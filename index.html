@@ -28,6 +28,54 @@
     #preview {
         margin-bottom: 100px;
     }
+     .profile {
+            background-color: whitesmoke;
+            width: calc(100% - 10px);
+            height: auto;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            max-width: 700px;
+            position: relative;
+            flex-direction: column;
+            margin-top: 50px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px 2px rgba(0, 0, 0, 0.3)
+        }
+
+        #profiletitle {
+            position: relative;
+            left: 0px;
+            top: -12px;
+            font-size: 20px;
+        }
+
+        #profiletable {
+            width: 100%;
+            table-layout: fixed;
+            left: 0px;
+            font-size: 18px;
+            border-collapse: collapse;
+            border: 2px solid black;
+        }
+
+        th,
+        td {
+            border: 2px solid black;
+            padding: 10px 14px;
+            word-break: break-word;
+            width: 50%;
+        }
+
+        th {
+            background-color: rgb(248, 248, 248);
+        }
+
+        td {
+            background-color: white;
+        }
+
 </style>
 </head>
 <body>
@@ -36,6 +84,24 @@
         <p>便利なウェブツールを公開しています。</p>
     <a rel="noopener noreferrer" href="https://niini-dev.github.io/html-preview-tool">HTMLプレビューサイト</a>
     <a target="_blank"rel="noopener noreferrer" href="https://niini-dev.github.io/hole-game/">🕳️穴ゲーム</a>
-
+<div class="profile">
+            <p id="profiletitle">&#x1F6E0;&#xFE0F;開発者のプロフィール</p>
+            <table id="profiletable" style="margin-bottom: 50px;">
+                <tr>
+                    <th>ニックネーム</th>
+                    <td>にいに</td>
+                </tr>
+                <tr>
+                    <th>趣味</th>
+                    <td>🎮ゲーム</td>
+                </tr>           
+                
+                
+                <tr>
+                    <th>好きな食べ物</th>
+                    <td>🍎りんご、🍍パイナップル</td>
+                </tr>
+            </table>
+        </div>
 </body>
 </html>
