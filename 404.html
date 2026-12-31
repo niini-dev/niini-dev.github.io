@@ -6,7 +6,7 @@
     <title>404エラー ページが見つかりません。</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=fullscreen" />
     <style>
-        * {
+         * {
             box-sizing: border-box;
         }
         body, html {
@@ -39,7 +39,6 @@
             background: #ffffff;
             box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
         }
-        /* 全画面表示中は枠線と角丸を消して画面ぴったりにする */
         #box:fullscreen,
         #box:-webkit-full-screen {
             width: 100vw;
@@ -59,26 +58,28 @@
             top: 12px;
             right: 12px;
             z-index: 999;
-            background: rgba(240, 248, 255, 0.92);
+            width: 48px;
+            height: 48px;
+            padding: 0;
+            background-color: aliceblue;
             border: 2px solid rgb(156, 181, 181);
-            border-radius: 10px;
-            padding: 6px;
+            border-radius: 12px;
             cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
             transition: transform 0.15s ease, background-color 0.15s ease;
         }
         #fs-btn:hover {
             transform: scale(1.1);
-            background: #ffffff;
+            background-color: #ffffff;
         }
         #fs-btn:active {
-            transform: scale(0.95);
+            transform: scale(0.92);
         }
         .material-symbols-outlined {
-            font-size: 26px;
+            font-size: 32px;
             line-height: 1;
             color: #1e293b;
             user-select: none;
