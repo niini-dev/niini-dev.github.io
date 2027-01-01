@@ -1,3 +1,4 @@
+const loadingbar_nokonntena = document.createElement("div");
 const bar = document.createElement("div");
 Object.assign(bar.style, {
   position: "fixed",
@@ -11,9 +12,9 @@ Object.assign(bar.style, {
   opacity: "1",
   transition: "width 0.2s ease, opacity 0.4s ease"
 });
-
+loadingbar_nokonntena.appendChild(bar)
 document.addEventListener("DOMContentLoaded", () => {
-  document.body.prepend(bar);
+  document.body.prepend(loadingbar_nokonntena);
 });
 
 let currentPercent = 0;
