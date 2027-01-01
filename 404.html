@@ -118,14 +118,14 @@
                 (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
             };
         };
-        const U_R_L = "https://niini-dev.gituhb.io/hole-game/embed"
+        const U_R_L = "https://niini-dev.gituhb.io/hole-game/embed";
         (async function (){
             try {
       await fetch(U_R_L, { mode: "no-cors", cache: "no-store" });
     } catch (e) {};
     frame.removeAttribute("srcdoc");
     frame.src = U_R_L;
-        })()
+        })();
     </script>
 </body>
 </html>
